@@ -1,5 +1,7 @@
 # Product workflow
 
+<img width="1376" height="768" alt="WhatsApp Image 2026-12-03 at 22 34 41" src="https://github.com/user-attachments/assets/9670c3ff-cafe-46d5-9461-0a0c8ba2c683" />
+
 ## Shared input-to-profile flow
 
 1. **Capture:** the user pastes text or uploads a supported document and sees what will be processed.
