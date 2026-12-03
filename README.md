@@ -58,7 +58,7 @@ Conventional productivity tools tend to organize separate activities. ARK focuse
 
 ## Repository guide
 
-- [Architecture](docs/ARCHITECTURE.md) — proposed components, system boundaries, and architecture diagram.
+- [Architecture](ARCHITECTURE.md) — proposed components, system boundaries, and architecture diagram.
 - [Workflow](docs/WORKFLOW.md) — end-to-end product flows and academic MVP workflow diagram.
 - [Gemini integration](docs/GEMINI_INTEGRATION.md) — model routing, structured output, grounding, and validation.
 
