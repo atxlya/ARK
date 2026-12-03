@@ -4,24 +4,8 @@ This architecture combines two reference flows: a personal assistant that onboar
 
 ## Compact architecture overview
 
-```mermaid
-flowchart TB
-  USER[User] --> WEB[ARK web app and PA]
-  WEB --> API[FastAPI: auth, consent, capability routing]
-  API --> CAP[ Evolve · Horizon · Orbit · Align ]
-  WEB --> ING[Onboarding and input capture]
-  ING --> GEM[Gemini: extraction and reasoning]
-  CAP --> RET[Hybrid retrieval]
-  RET --> GEM
-  GEM --> REVIEW[Validate, show evidence, request user review]
-  REVIEW --> MEM[Shared personal intelligence graph]
-  MEM --> DB[(PostgreSQL + pgvector)]
-  GEM --> TOOLS[Scoped function calls]
-  TOOLS --> APPROVE[User approves proposed actions]
-  APPROVE --> DB
-  DB --> HOME[Personalized ARK home and refreshed insights]
-  HOME --> WEB
-```
+<img width="924" height="1600" alt="WhatsApp Image 2026-12-03 at 23 00 25" src="https://github.com/user-attachments/assets/4242669e-d5ed-48e5-a4bc-d8ef1640541b" />
+
 
 On first use, the web app explains ARK, obtains sign-in and consent, then the PA collects background, ambitions, interests, skills, and current activities. Evolve proposes an initial profile and life map; the user reviews it before it enters shared memory. Later conversations and authorized inputs follow the same capture, extraction, review, and graph-update loop, refreshing relevant Evolve, Horizon, Orbit, and Align context.
 
