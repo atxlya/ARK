@@ -58,11 +58,9 @@ Conventional productivity tools tend to organize separate activities. ARK focuse
 
 ## Repository guide
 
-- [Product overview](docs/PRODUCT_OVERVIEW.md) — vision, user journey, principles, and capability details.
 - [Architecture](docs/ARCHITECTURE.md) — proposed components, system boundaries, and architecture diagram.
 - [Workflow](docs/WORKFLOW.md) — end-to-end product flows and academic MVP workflow diagram.
 - [Gemini integration](docs/GEMINI_INTEGRATION.md) — model routing, structured output, grounding, and validation.
-- [Roadmap](docs/ROADMAP.md) — proposed build sequence.
 
 ## Project status
 
